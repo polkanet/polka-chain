@@ -53,6 +53,14 @@ pub const BlockchainError = error{
     SerializationError,
 };
 
+pub const DaemonError = error{
+    InvalidPeerAddress,
+    InvalidHash,
+    NetworkError,
+    UnknownValidator,
+    UnknownAddress,
+};
+
 /// Common constants
 pub const Constants = struct {
     pub const GENESIS_TIMESTAMP: u64 = 1745157600; // Example: April 20, 2025 12:00 UTC (change!)
